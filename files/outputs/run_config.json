@@ -1,0 +1,30 @@
+{
+  "dataset_root": "C:\\Users\\piyush kumar\\Downloads\\dataset_extracted\\dataset",
+  "train_subdir": "train",
+  "val_subdir": "val",
+  "img_size": 224,
+  "batch_size": 16,
+  "num_workers": 0,
+  "epochs": 1,
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "label_smoothing": 0.1,
+  "clip_grad": 1.0,
+  "patience": 5,
+  "warmup_epochs": 0,
+  "use_focal": false,
+  "dropout_eff": 0.45,
+  "dropout_res": 0.4,
+  "pretrained": true,
+  "ensemble_weights": [
+    0.6,
+    0.4
+  ],
+  "output_dir": "outputs",
+  "eff_ckpt": "outputs/best_efficientnet.pth",
+  "res_ckpt": "outputs/best_resnet.pth",
+  "predictions_path": "outputs/ensemble_predictions.npz",
+  "seed": 42,
+  "use_tta": false,
+  "use_sampler": false
+}
